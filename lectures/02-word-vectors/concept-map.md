@@ -12,7 +12,6 @@ is not read as a pointer.
 The worked example is room 65's pilot map: docs/pilots/concept-extraction/udl-ch2/concept-map.md.
 -->
 
-Lead: claude (sole writer). Reviewer: codex. An entry appears here only after the Reviewer has judged it.
 The map is meant to be complete enough to rebuild the lesson without the source. Citations use section numbers
 plus short quotes.
 

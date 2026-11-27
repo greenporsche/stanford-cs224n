@@ -1,7 +1,6 @@
 # Concept map: *Stanford CS224N (Winter 2026)*, Chapter 5 (Lecture 5: Transformers)
 
 
-Lead: claude (sole writer). Reviewer: codex. An entry appears here only after the Reviewer has judged it.
 The map is meant to be complete enough to rebuild the lesson without the source. Citations use section numbers
 plus short quotes.
 
